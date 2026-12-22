@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 98" width="100" height="98" role="img">
+<title>HTML</title>
+<style>@media (prefers-reduced-motion: no-preference) {.logo{animation:lift 7s ease-in-out 0.00s infinite}}
+@keyframes lift{0%,14%,100%{transform:none}7%{transform:translateY(-4px)}}</style>
+<rect x="0.5" y="0.5" width="99" height="91" rx="10" fill="none" stroke="#30343a"/>
+<g class="logo"><path transform="translate(34 18) scale(1.3333)" fill="#e5546f" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></g>
+<text x="50" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#a1a09a" text-anchor="middle" xml:space="preserve">HTML</text>
+</svg>

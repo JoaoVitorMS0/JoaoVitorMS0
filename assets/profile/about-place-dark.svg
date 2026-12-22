@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 118" width="412" height="118" role="img">
+<title>Base: Aracaju, Sergipe. Brasil</title>
+<clipPath id="card"><rect x=".5" y=".5" width="411" height="111" rx="10"/></clipPath>
+<g clip-path="url(#card)"><rect width="96" height="112" fill="#2a2215"/><style>@media (prefers-reduced-motion: no-preference) {.pin{animation:hop 2.6s cubic-bezier(.3,0,.3,1) infinite}.ring{transform-origin:48px 80px;animation:ring 2.6s ease-out infinite}}
+@keyframes hop{0%,40%,100%{transform:none}20%{transform:translateY(-8px)}}@keyframes ring{0%,30%{transform:scale(.3);opacity:0}40%{opacity:.9}100%{transform:scale(1.3);opacity:0}}</style>
+<ellipse class="ring" cx="48" cy="80" rx="18" ry="5" fill="none" stroke="#d9a441" stroke-width="2"/>
+<g class="pin"><path d="M48 80c-10-12-16-20-16-28a16 16 0 0 1 32 0c0 8-6 16-16 28z" fill="#d9a441"/><circle cx="48" cy="52" r="6" fill="#2b1319"/></g></g>
+<rect x="0.5" y="0.5" width="411" height="111" rx="10" fill="none" stroke="#30343a"/>
+<text x="116" y="35" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#d9a441" text-anchor="start" xml:space="preserve">Base</text>
+<text x="116" y="63" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ededec" text-anchor="start" xml:space="preserve">Aracaju, Sergipe</text>
+<text x="116" y="86" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#a1a09a" text-anchor="start" xml:space="preserve">Brasil</text>
+</svg>

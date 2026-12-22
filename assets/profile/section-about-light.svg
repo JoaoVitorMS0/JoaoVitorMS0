@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 40" width="456" height="40" role="img">
+<title>Sobre mim: &lt;SobreMim /&gt;</title>
+<style>@media (prefers-reduced-motion: no-preference) {.cursor{animation:move 6.5s linear infinite,blink 1.1s steps(1) infinite}.typed{animation:type 6.5s linear infinite}.blade{animation:slash 6.5s cubic-bezier(.7,0,.2,1) infinite}.glint{animation:glint 6.5s ease-out infinite}}
+@keyframes type{0%,10%{clip-path:inset(-20% 100% -20% 0);animation-timing-function:steps(12)}24%,96%{clip-path:inset(-20% 0 -20% 0)}100%{clip-path:inset(-20% 100% -20% 0)}}
+@keyframes move{0%,10%{transform:translateX(0);animation-timing-function:steps(12)}24%,96%{transform:translateX(130.0px)}100%{transform:translateX(0)}}
+@keyframes blink{65%{opacity:0}}
+@keyframes slash{0%,25%{clip-path:inset(-50% 100% -50% 0)}30%,94%{clip-path:inset(-50% 0 -50% 0)}97%,100%{clip-path:inset(-50% 0 -50% 100%)}}
+@keyframes glint{0%,28%{transform:translateX(0);opacity:0}30%{opacity:1}40%{transform:translateX(130.0px);opacity:0}100%{opacity:0}}</style>
+<text x="0" y="21" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="18" fill="#8c959f" textLength="32.5" xml:space="preserve">01 </text>
+<text class="typed" x="32.5" y="21" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="18" textLength="130.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#AB1B3A" font-weight="400">&lt;</tspan><tspan fill="#1f2328" font-weight="700">SobreMim</tspan><tspan fill="#AB1B3A" font-weight="400"> /&gt;</tspan></text>
+<rect class="cursor" x="39.5" y="5.2" width="9" height="19.8" rx="1" fill="#AB1B3A" transform="translate(130.0 0)"/>
+<path class="blade" d="M32.5 33L44.5 31.2L158.5 31.6L172.5 32.6L158.5 34.2L44.5 34.6Z" fill="#AB1B3A"/>
+<rect class="glint" x="32.5" y="31" width="26" height="3.6" rx="1.8" fill="#fff" opacity="0"/>
+</svg>
