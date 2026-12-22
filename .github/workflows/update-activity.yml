@@ -13,15 +13,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Generate activity
+      - name: Generate activity cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_LOGIN: ${{ github.repository_owner }}
         run: python scripts/update_activity.py
-      - name: Commit updated chart
+      - name: Commit updated cards
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/activity.svg
+          git add assets/profile/stats-*.svg
           git diff --cached --quiet || git commit -m 'chore: update GitHub activity'
           git push

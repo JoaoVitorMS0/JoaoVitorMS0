@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 282" width="412" height="282" role="img">
+<title>Imersão Back-end. Projeto de back-end feito na imersão da Alura com o Google Gemini. JavaScript · Shell</title>
+<clipPath id="card"><rect x=".5" y=".5" width="411" height="275" rx="10"/></clipPath>
+<g clip-path="url(#card)"><rect width="412" height="134" fill="#f8efdc"/><style>@media (prefers-reduced-motion: no-preference) {.req{animation:req 3s ease-in-out infinite}.res{animation:res 3s ease-in-out infinite}.led{animation:led 3s steps(1) infinite}}
+@keyframes req{0%{transform:none;opacity:0}5%{opacity:1}40%{transform:translateX(96px);opacity:1}45%,100%{transform:translateX(96px);opacity:0}}
+@keyframes res{0%,50%{transform:none;opacity:0}55%{opacity:1}90%{transform:translateX(-96px);opacity:1}95%,100%{transform:translateX(-96px);opacity:0}}
+@keyframes led{0%,40%{opacity:.3}45%,55%{opacity:1}60%,100%{opacity:.3}}</style>
+<rect x="40" y="40" width="90" height="56" rx="8" fill="none" stroke="#59636e" stroke-width="2"/><text x="85" y="73" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#59636e" text-anchor="middle" xml:space="preserve">cliente</text>
+<rect x="282" y="30" width="90" height="34" rx="6" fill="#9a6b12"/><rect x="282" y="70" width="90" height="34" rx="6" fill="#9a6b12"/>
+<circle class="led" cx="300" cy="47" r="4" fill="#9a6b12"/><circle class="led" style="animation-delay:.2s" cx="300" cy="87" r="4" fill="#9a6b12"/>
+<path d="M312 47h44M312 87h44" stroke="#ffffff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+<path d="M138 60h136M138 78h136" stroke="#d0d7de" stroke-width="2" stroke-dasharray="4 5"/>
+<g class="req"><rect x="138" y="52" width="48" height="16" rx="8" fill="#9a6b12"/><text x="162" y="64" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#3a2a2d" text-anchor="middle" xml:space="preserve">GET</text></g>
+<g class="res"><rect x="230" y="70" width="48" height="16" rx="8" fill="#AB1B3A"/><text x="254" y="82" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10" font-weight="700" fill="#3a2a2d" text-anchor="middle" xml:space="preserve">200</text></g></g>
+<rect x="0.5" y="0.5" width="411" height="275" rx="10" fill="none" stroke="#d0d7de"/>
+<text x="24" y="170" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve" letter-spacing="-0.2">Imersão Back-end</text>
+<text x="24" y="198" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">Projeto de back-end feito na imersão da Alura</text><text x="24" y="220" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">com o Google Gemini.</text>
+<text x="24" y="254" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="13" font-weight="500" fill="#AB1B3A" text-anchor="start" xml:space="preserve">JavaScript · Shell</text>
+</svg>
