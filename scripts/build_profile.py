@@ -3,9 +3,7 @@
 Uso: python3 scripts/build_profile.py
 Os arquivos saem em assets/profile/<nome>-dark.svg e <nome>-light.svg.
 """
-from theme import ICONS, MONO, REDUCED, SANS, THEMES, svg, text, wrap, write
-
-USER = "joao"
+from theme import ICONS, MONO, REDUCED, SANS, THEMES, esc, svg, text, wrap, write
 
 # ---------------------------------------------------------------- links
 
@@ -31,38 +29,41 @@ def link_card(t, label, icon, index):
 # ---------------------------------------------------------------- títulos de seção
 
 SECTIONS = [
-    ("about", "01", "whoami", "Sobre mim"),
-    ("projects", "02", "ls projetos/", "Projetos"),
-    ("stack", "03", "cat stack.txt", "Stack"),
-    ("activity", "04", "git log --stat", "Atividade no GitHub"),
-    ("contact", "05", "./contato.sh", "Contato"),
+    ("about", "01", "SobreMim", None, "Sobre mim"),
+    ("projects", "02", "Projetos", ("total", "{4}"), "Projetos"),
+    ("stack", "03", "Stack", None, "Stack"),
+    ("activity", "04", "Atividade", ("periodo", '"12m"'), "Atividade no GitHub"),
+    ("contact", "05", "Contato", None, "Contato"),
 ]
 CHAR = 10.837  # largura de um caractere monoespaçado em 18px
 
 
-def section(t, number, command, title):
-    prompt = [
-        (f"{number} ", t["faint"], 400),
-        (USER, t["red_text"], 600),
-        ("@", t["faint"], 400),
-        ("github", t["gold"], 400),
-        (":", t["faint"], 400),
-        ("~", t["muted"], 400),
-        ("$ ", t["red_text"], 400),
-    ]
-    prompt_len = sum(len(p[0]) for p in prompt)
-    start = round(prompt_len * CHAR, 1)
-    width = round(len(command) * CHAR, 1)
-    steps = len(command)
-    spans = "".join(f'<tspan fill="{c}" font-weight="{w}">{s}</tspan>' for s, c, w in prompt)
-    body = f"""<text x="0" y="21" font-family="{MONO}" font-size="18" textLength="{start}" xml:space="preserve">{spans}</text>
-<style>{REDUCED} {{.cursor{{animation:move 6.5s linear infinite,blink 1.1s steps(1) infinite}}.typed{{animation:type 6.5s linear infinite}}}}
-@keyframes type{{0%,12%{{clip-path:inset(-20% 100% -20% 0);animation-timing-function:steps({steps})}}22%,96%{{clip-path:inset(-20% 0 -20% 0);animation-timing-function:steps({steps})}}100%{{clip-path:inset(-20% 100% -20% 0)}}}}
-@keyframes move{{0%,12%{{transform:translateX(0);animation-timing-function:steps({steps})}}22%,96%{{transform:translateX({width}px);animation-timing-function:steps({steps})}}100%{{transform:translateX(0)}}}}
-@keyframes blink{{65%{{opacity:0}}}}</style>
-<text class="typed" x="{start}" y="21" font-family="{MONO}" font-size="18" font-weight="700" fill="{t['text']}" textLength="{width}" xml:space="preserve">{command}</text>
-<rect class="cursor" x="{start + 3}" y="5.2" width="9" height="19.8" rx="1" fill="{t['red']}" transform="translate({width} 0)"/>"""
-    return svg(456, 30, f"{title}: {command}", body)
+def section(t, number, component, prop, title):
+    """Tag JSX digitada e, no fim, um traço de katana sublinhando o título."""
+    parts = [("<", t["red_text"], 400), (component, t["text"], 700)]
+    if prop:
+        parts += [(" " + prop[0], t["gold"], 400), ("=", t["faint"], 400), (prop[1], t["muted"], 400)]
+    parts.append((" />", t["red_text"], 400))
+    tag = "".join(p[0] for p in parts)
+    spans = "".join(f'<tspan fill="{c}" font-weight="{w}">{esc(s)}</tspan>' for s, c, w in parts)
+    num = f"{number} "
+    start = round(len(num) * CHAR, 1)
+    width = round(len(tag) * CHAR, 1)
+    steps = len(tag)
+    x0, x1 = start, round(start + width, 1)
+    blade = f"M{x0} 33L{x0 + 12} 31.2L{x1 - 4} 31.6L{x1 + 10} 32.6L{x1 - 4} 34.2L{x0 + 12} 34.6Z"
+    body = f"""<style>{REDUCED} {{.cursor{{animation:move 6.5s linear infinite,blink 1.1s steps(1) infinite}}.typed{{animation:type 6.5s linear infinite}}.blade{{animation:slash 6.5s cubic-bezier(.7,0,.2,1) infinite}}.glint{{animation:glint 6.5s ease-out infinite}}}}
+@keyframes type{{0%,10%{{clip-path:inset(-20% 100% -20% 0);animation-timing-function:steps({steps})}}24%,96%{{clip-path:inset(-20% 0 -20% 0)}}100%{{clip-path:inset(-20% 100% -20% 0)}}}}
+@keyframes move{{0%,10%{{transform:translateX(0);animation-timing-function:steps({steps})}}24%,96%{{transform:translateX({width}px)}}100%{{transform:translateX(0)}}}}
+@keyframes blink{{65%{{opacity:0}}}}
+@keyframes slash{{0%,25%{{clip-path:inset(-50% 100% -50% 0)}}30%,94%{{clip-path:inset(-50% 0 -50% 0)}}97%,100%{{clip-path:inset(-50% 0 -50% 100%)}}}}
+@keyframes glint{{0%,28%{{transform:translateX(0);opacity:0}}30%{{opacity:1}}40%{{transform:translateX({width}px);opacity:0}}100%{{opacity:0}}}}</style>
+<text x="0" y="21" font-family="{MONO}" font-size="18" fill="{t['faint']}" textLength="{start}" xml:space="preserve">{num}</text>
+<text class="typed" x="{start}" y="21" font-family="{MONO}" font-size="18" textLength="{width}" lengthAdjust="spacingAndGlyphs" xml:space="preserve">{spans}</text>
+<rect class="cursor" x="{start + 7}" y="5.2" width="9" height="19.8" rx="1" fill="{t['red']}" transform="translate({width} 0)"/>
+<path class="blade" d="{blade}" fill="{t['red']}"/>
+<rect class="glint" x="{x0}" y="31" width="26" height="3.6" rx="1.8" fill="#fff" opacity="0"/>"""
+    return svg(456, 40, f"{title}: {tag}", body)
 
 
 # ---------------------------------------------------------------- sobre mim
@@ -225,8 +226,8 @@ def main():
     for name, t in THEMES.items():
         for i, (slug, label, icon) in enumerate(LINKS):
             write(f"link-{slug}", name, link_card(t, label, icon, i))
-        for slug, number, command, title in SECTIONS:
-            write(f"section-{slug}", name, section(t, number, command, title))
+        for slug, number, component, prop, title in SECTIONS:
+            write(f"section-{slug}", name, section(t, number, component, prop, title))
         for slug, label, title, subtitle, icon, tone in ABOUT:
             write(f"about-{slug}", name, about_card(t, label, title, subtitle, icon, tone))
         for slug, title, description, tech, art, tone in PROJECTS:

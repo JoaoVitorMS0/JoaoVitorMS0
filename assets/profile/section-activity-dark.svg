@@ -1,10 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 30" width="456" height="30" role="img">
-<title>Atividade no GitHub: git log --stat</title>
-<text x="0" y="21" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="18" textLength="195.1" xml:space="preserve"><tspan fill="#8b8a92" font-weight="400">04 </tspan><tspan fill="#e5546f" font-weight="600">joao</tspan><tspan fill="#8b8a92" font-weight="400">@</tspan><tspan fill="#d9a441" font-weight="400">github</tspan><tspan fill="#8b8a92" font-weight="400">:</tspan><tspan fill="#a1a09a" font-weight="400">~</tspan><tspan fill="#e5546f" font-weight="400">$ </tspan></text>
-<style>@media (prefers-reduced-motion: no-preference) {.cursor{animation:move 6.5s linear infinite,blink 1.1s steps(1) infinite}.typed{animation:type 6.5s linear infinite}}
-@keyframes type{0%,12%{clip-path:inset(-20% 100% -20% 0);animation-timing-function:steps(14)}22%,96%{clip-path:inset(-20% 0 -20% 0);animation-timing-function:steps(14)}100%{clip-path:inset(-20% 100% -20% 0)}}
-@keyframes move{0%,12%{transform:translateX(0);animation-timing-function:steps(14)}22%,96%{transform:translateX(151.7px);animation-timing-function:steps(14)}100%{transform:translateX(0)}}
-@keyframes blink{65%{opacity:0}}</style>
-<text class="typed" x="195.1" y="21" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="700" fill="#ededec" textLength="151.7" xml:space="preserve">git log --stat</text>
-<rect class="cursor" x="198.1" y="5.2" width="9" height="19.8" rx="1" fill="#AB1B3A" transform="translate(151.7 0)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 40" width="456" height="40" role="img">
+<title>Atividade no GitHub: &lt;Atividade periodo=&quot;12m&quot; /&gt;</title>
+<style>@media (prefers-reduced-motion: no-preference) {.cursor{animation:move 6.5s linear infinite,blink 1.1s steps(1) infinite}.typed{animation:type 6.5s linear infinite}.blade{animation:slash 6.5s cubic-bezier(.7,0,.2,1) infinite}.glint{animation:glint 6.5s ease-out infinite}}
+@keyframes type{0%,10%{clip-path:inset(-20% 100% -20% 0);animation-timing-function:steps(27)}24%,96%{clip-path:inset(-20% 0 -20% 0)}100%{clip-path:inset(-20% 100% -20% 0)}}
+@keyframes move{0%,10%{transform:translateX(0);animation-timing-function:steps(27)}24%,96%{transform:translateX(292.6px)}100%{transform:translateX(0)}}
+@keyframes blink{65%{opacity:0}}
+@keyframes slash{0%,25%{clip-path:inset(-50% 100% -50% 0)}30%,94%{clip-path:inset(-50% 0 -50% 0)}97%,100%{clip-path:inset(-50% 0 -50% 100%)}}
+@keyframes glint{0%,28%{transform:translateX(0);opacity:0}30%{opacity:1}40%{transform:translateX(292.6px);opacity:0}100%{opacity:0}}</style>
+<text x="0" y="21" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="18" fill="#8b8a92" textLength="32.5" xml:space="preserve">04 </text>
+<text class="typed" x="32.5" y="21" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="18" textLength="292.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#e5546f" font-weight="400">&lt;</tspan><tspan fill="#ededec" font-weight="700">Atividade</tspan><tspan fill="#d9a441" font-weight="400"> periodo</tspan><tspan fill="#8b8a92" font-weight="400">=</tspan><tspan fill="#a1a09a" font-weight="400">&quot;12m&quot;</tspan><tspan fill="#e5546f" font-weight="400"> /&gt;</tspan></text>
+<rect class="cursor" x="39.5" y="5.2" width="9" height="19.8" rx="1" fill="#AB1B3A" transform="translate(292.6 0)"/>
+<path class="blade" d="M32.5 33L44.5 31.2L321.1 31.6L335.1 32.6L321.1 34.2L44.5 34.6Z" fill="#AB1B3A"/>
+<rect class="glint" x="32.5" y="31" width="26" height="3.6" rx="1.8" fill="#fff" opacity="0"/>
 </svg>
