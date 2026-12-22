@@ -1,86 +1,77 @@
 <div align="center">
 
-# 👋 Olá, mundo! Eu sou o João Vitor
+<picture>
+  <img src="./assets/banner.svg" alt="João Vitor — Software Engineer · Full-Stack Developer. Samurai de armadura vermelha sob uma sakura ao entardecer." width="100%">
+</picture>
 
-### 💻 Desenvolvedor Front-End
-
-<p>
-  Estudante de <strong>Sistemas de Informação</strong> e desenvolvedor web apaixonado por criar interfaces modernas e performáticas. Estou sempre buscando evoluir minhas habilidades técnicas e construir projetos que resolvam problemas reais.
-</p>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaovmsantana/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/__vitorjoao_/)
+<a href="https://www.linkedin.com/in/joaovmsantana/"><img src="https://img.shields.io/badge/LinkedIn-241b2d?style=for-the-badge&logo=linkedin&logoColor=f8d4df" alt="LinkedIn"></a>
+<a href="https://github.com/JoaoVitorMS0"><img src="https://img.shields.io/badge/GitHub-241b2d?style=for-the-badge&logo=github&logoColor=f8d4df" alt="GitHub"></a>
+<a href="https://www.instagram.com/__vitorjoao_/"><img src="https://img.shields.io/badge/Instagram-241b2d?style=for-the-badge&logo=instagram&logoColor=f8d4df" alt="Instagram"></a>
 
 </div>
 
----
+## <img src="./assets/blossom.svg" width="20" alt=""> Sobre mim
 
-## 🎯 Objetivo
+Sou Software Engineer e desenvolvedor Full-Stack, estudante do **8º período de Sistemas de Informação** na Universidade Tiradentes (Unit).
 
-Contribuir em **projetos reais** que me desafiem e me façam crescer como desenvolvedor. Busco constantemente evoluir minhas habilidades, aprender com times experientes e entregar interfaces que gerem valor — unindo boas práticas, colaboração e muita vontade de construir coisas incríveis.
+Atuo do front-end ao back-end, desenvolvendo interfaces modernas e responsivas com React, Next.js e Tailwind CSS, prototipando no Figma e construindo soluções de back-end com Python. Utilizo Git e GitHub para versionamento e integro inteligência artificial ao meu fluxo de desenvolvimento para prototipar, validar ideias e acelerar entregas.
 
----
+<img src="./assets/about.svg" alt="Desenvolvimento full-stack; Sistemas de Informação, 8º período; Inteligência Artificial; Aracaju, Sergipe, Brasil." width="100%">
 
-## 🧠 Minhas habilidades
+## <img src="./assets/blossom.svg" width="20" alt=""> Projetos
 
-- 🎨 Criação de interfaces modernas, responsivas e acessíveis
-- ⚡ Desenvolvimento de sites e aplicações performáticas
-- 🧩 Componentização e reutilização de código com React
-- 📱 Design responsivo e adaptado para diferentes dispositivos
-- 🔍 Atenção à experiência do usuário (UX) e usabilidade
-- 🧹 Código limpo, organizado e seguindo boas práticas
-- 🔗 Integração de APIs e consumo de dados externos
-- 🗂️ Versionamento de código com Git e GitHub
-- 🖌️ Prototipação e leitura de layouts no Figma
-- 🚀 Projetos pessoais no portfólio para aplicar e demonstrar o que aprendo
+<table width="100%">
+<tr>
+<td width="50%">
 
----
+[**Spotify — Imersão React**](https://github.com/JoaoVitorMS0/Spotify-imersao-react)
 
-## 🛠️ Linguagens e Tecnologias
+Projeto de interface web desenvolvido com JavaScript.
 
-<div align="center">
+</td>
+<td width="50%">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+[**Imersão Dev**](https://github.com/JoaoVitorMS0/imersao-dev)
 
-</div>
+Experimentos de desenvolvimento web com Alura e Gemini.
 
----
+</td>
+</tr>
+<tr>
+<td>
 
-## 📊 GitHub Stats
+[**Imersão Back-end**](https://github.com/JoaoVitorMS0/imersao-backend)
 
-<div align="center">
+Projeto de desenvolvimento back-end da Alura com Gemini.
 
-[![](https://raw.githubusercontent.com/JoaoVitorMS0/JoaoVitorMS0/main/profile-summary-card-output/discord_old_blurple/0-profile-details.svg)](https://github.com/JoaoVitorMS0)
+</td>
+<td>
 
-[![](https://raw.githubusercontent.com/JoaoVitorMS0/JoaoVitorMS0/main/profile-summary-card-output/discord_old_blurple/1-repos-per-language.svg)](https://github.com/JoaoVitorMS0) [![](https://raw.githubusercontent.com/JoaoVitorMS0/JoaoVitorMS0/main/profile-summary-card-output/discord_old_blurple/2-most-commit-language.svg)](https://github.com/JoaoVitorMS0)
+[**Imersão de Dados**](https://github.com/JoaoVitorMS0/imersao-dados-python-alura-2025)
 
-[![](https://raw.githubusercontent.com/JoaoVitorMS0/JoaoVitorMS0/main/profile-summary-card-output/discord_old_blurple/3-stats.svg)](https://github.com/JoaoVitorMS0) [![](https://raw.githubusercontent.com/JoaoVitorMS0/JoaoVitorMS0/main/profile-summary-card-output/discord_old_blurple/4-productive-time.svg)](https://github.com/JoaoVitorMS0)
+Projeto de análise de dados utilizando Python.
 
+</td>
+</tr>
+</table>
 
-</div>
+## <img src="./assets/blossom.svg" width="20" alt=""> Stack
 
----
+**Front-end**
 
-## 📬 Entre em Contato
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js e Tailwind CSS">
 
-<div align="center">
+**Back-end e ferramentas**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaovmsantana/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/__vitorjoao_/)
+<img src="https://skillicons.dev/icons?i=py,git,github,figma" alt="Python, Git, GitHub e Figma">
 
-</div>
+## <img src="./assets/blossom.svg" width="20" alt=""> Atividade no GitHub
 
----
+<img src="./assets/activity.svg" alt="Gráfico de contribuições do GitHub nos últimos 12 meses" width="100%">
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=JoaoVitorMS0&color=blueviolet&style=flat-square&label=Visualizações+do+Perfil" alt="Profile views"/>
-</div>
+## <img src="./assets/blossom.svg" width="20" alt=""> Contato
+
+Vamos conversar sobre desenvolvimento de software, projetos full-stack e inteligência artificial?
+
+[LinkedIn](https://www.linkedin.com/in/joaovmsantana/) · [GitHub](https://github.com/JoaoVitorMS0)
+
